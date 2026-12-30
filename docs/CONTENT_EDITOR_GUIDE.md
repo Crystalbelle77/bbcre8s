@@ -5,7 +5,7 @@ All site content is managed through **Sveltia CMS** — no code editing required
 ## Getting Started
 
 1. Go to **https://bbcre8s.com/admin**
-2. Log in with your GitHub account (use the same account that has access to the `jasoncookdesign/bbcre8s` repository)
+2. Log in with your GitHub account (use the same account that has access to the `Crystalbelle77/bbcre8s` repository)
 3. Make your changes and click **Save** — each save opens a pull request for review
 4. Click **Publish Entry** in the editor (or find your change under **Editorial Workflow** in the top menu and click **Publish Entry** there)
 5. The site rebuilds automatically within about 1 minute
@@ -97,4 +97,4 @@ Keep images lightweight — optimize before uploading. The site is designed arou
 
 - Check that `visible` is set to `true` on the entry
 - Check that a required field isn't blank — a missing field will cause the build to fail
-- Check the **Actions** tab in the GitHub repository (`https://github.com/jasoncookdesign/bbcre8s/actions`) to see if a recent build failed and why
+- Check the **Actions** tab in the GitHub repository (`https://github.com/Crystalbelle77/bbcre8s/actions`) to see if a recent build failed and why
