@@ -21,7 +21,7 @@
 
 backend:
   name: github
-  repo: jasoncookdesign/bbcre8s
+  repo: Crystalbelle77/bbcre8s
   branch: main
   base_url: https://bbcre8s-cms-auth.bbcre8s4ugc.workers.dev
 

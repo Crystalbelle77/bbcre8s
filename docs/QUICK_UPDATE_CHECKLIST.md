@@ -79,5 +79,5 @@ Go to **https://bbcre8s.com/admin** → log in with GitHub → make changes → 
 ## If the Site Doesn't Update
 
 - Wait 2–3 minutes (builds occasionally take longer)
-- Check https://github.com/jasoncookdesign/bbcre8s/actions for build errors
+- Check https://github.com/Crystalbelle77/bbcre8s/actions for build errors
 - A missing required field will cause the build to fail — the live site stays on its last good version
